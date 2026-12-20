@@ -1,0 +1,2 @@
+# Ninja
+For passive income
